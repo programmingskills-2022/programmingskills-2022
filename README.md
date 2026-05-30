@@ -11,8 +11,8 @@
 <br />
 
 [![GitHub](https://img.shields.io/badge/GitHub-programmingskills--2022-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/programmingskills-2022)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/t-haeri-74284279)
 [![Portfolio](https://img.shields.io/badge/Portfolio-fullstack--todo-2563EB?style=for-the-badge&logo=visualstudio&logoColor=white)](https://github.com/programmingskills-2022/fullstack-dotnet-react-sql)
-[![Email](https://img.shields.io/badge/Contact-via_GitHub-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/programmingskills-2022)
 
 </div>
 
@@ -100,7 +100,7 @@ I design REST APIs, build responsive frontends, and ship data-driven application
 ### Open to collaboration and new opportunities
 
 [![GitHub followers](https://img.shields.io/github/followers/programmingskills-2022?label=Followers&style=social)](https://github.com/programmingskills-2022)
-[![GitHub stars](https://img.shields.io/github/stars/programmingskills-2022?label=Stars&style=social)](https://github.com/programmingskills-2022)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Taraneh_Haeri-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/t-haeri-74284279)
 
 <br />
 
